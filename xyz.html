@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <style>
+    :root {
+      --primary: #4a5cff;
+      --dark: #0f0f0f;
+      --light: #ffffff;
+      --gray: #909090;
+      --spacing: 1.2rem;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: var(--dark);
+      color: var(--light);
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 2rem;
+      position: sticky;
+      top: 0;
+      background: rgba(15, 15, 15, 0.8);
+      backdrop-filter: blur(10px);
+      z-index: 10;
+    }
+
+    header nav a {
+      margin-left: 1.8rem;
+      text-decoration: none;
+      color: var(--light);
+      transition: 0.3s ease;
+      font-size: 1rem;
+    }
+
+    header nav a:hover {
+      color: var(--primary);
+      transform: translateY(-2px);
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 0 2rem;
+      text-align: center;
+      animation: fadeIn 1.5s ease;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      max-width: 600px;
+      font-size: 1.1rem;
+      color: var(--gray);
+    }
+
+    .btn-primary {
+      margin-top: 2rem;
+      padding: 0.8rem 2rem;
+      background: var(--primary);
+      border: none;
+      color: var(--light);
+      font-size: 1rem;
+      cursor: pointer;
+      border-radius: 0.5rem;
+      transition: 0.3s ease;
+    }
+
+    .btn-primary:hover {
+      background: #3747ff;
+      transform: scale(1.05);
+    }
+
+    /* About Section (Flexbox) */
+    .about {
+      padding: 4rem 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .about-container {
+      max-width: 900px;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    /* Projects Section (GRID) */
+    .projects {
+      padding: 4rem 2rem;
+    }
+
+    .projects h2 {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .project-card {
+      background: #1a1a1a;
+      padding: 1.5rem;
+      border-radius: 0.8rem;
+      transition: 0.3s ease;
+      border: 1px solid #222;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--primary);
+    }
+
+    /* Contact Section */
+    .contact {
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #111;
+      margin-top: 2rem;
+      color: var(--gray);
+    }
+
+    /* Keyframe Animation */
+    @keyframes fadeIn {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (min-width: 768px) {
+      .hero h1 {
+        font-size: 4rem;
+      }
+      .about-container {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>MyPortfolio</h2>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero">
+    <h1>Hi, I'm a Web Developer</h1>
+    <p>I create clean, modern, and responsive websites using HTML, CSS, JavaScript, and modern frameworks.</p>
+    <button class="btn-primary">View My Work</button>
+  </section>
+
+  <section class="about" id="about">
+    <h2>About Me</h2>
+    <div class="about-container">
+      <p>
+        I specialize in front‑end development and love crafting visually appealing web experiences. I use modern
+        techniques like Flexbox, Grid, media queries, animations, and responsive design best practices.
+      </p>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">Project 1</div>
+      <div class="project-card">Project 2</div>
+      <div class="project-card">Project 3</div>
+      <div class="project-card">Project 4</div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>Feel free to reach out for collaborations or project work.</p>
+  </section>
+
+  <footer>
+    © 2025 MyPortfolio — All Rights Reserved
+  </footer>
+
+</body>
+</html>
